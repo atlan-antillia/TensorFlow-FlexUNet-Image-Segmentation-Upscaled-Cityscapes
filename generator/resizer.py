@@ -46,7 +46,7 @@ class Resizer:
       image = cv2.imread(image_files[i])
       mask  = cv2.imread(mask_files[i])
       h, w  = image.shape[:2]
-      # Moddifie the mask color order to RGB from BGR 
+      # Modified the mask color order to RGB from BGR 
       mask  = cv2.cvtColor(mask, cv2.COLOR_BGR2RGB)
       wr = w * self.resize_ratio
       hr = h * self.resize_ratio
