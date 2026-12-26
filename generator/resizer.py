@@ -33,7 +33,7 @@ class Resizer:
   def __init__(self, ratio=3):
     self.resize_ratio = ratio
      
-  def generate(self, ratio, images_dir, masks_dir, output_images_dir, output_masks_dir):
+  def generate(self, images_dir, masks_dir, output_images_dir, output_masks_dir):
     self.output_images_dir = output_images_dir
     self.output_masks_dir  = output_masks_dir
 
