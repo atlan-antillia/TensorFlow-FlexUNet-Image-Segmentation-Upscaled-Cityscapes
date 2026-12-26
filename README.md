@@ -1,5 +1,5 @@
 <h2>TensorFlow-FlexUNet-Image-Segmentation-Upscaled-Cityscapes (2026/12/27)</h2>
-Sarah T. Arai<br>
+Toshiyuki Arai<br>
 Software Laboratory antillia.com<br><br>
 This is the first experiment of Image Segmentation for <b>Upscaled-Cityscapes</b>
  based on
