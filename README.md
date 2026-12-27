@@ -52,7 +52,7 @@ For more detail of the labels of the cityscapes, please refer to <a href="https:
 labels.py</a>.  This mapping table is actually the same as the table of <b>KITTI semantic segmentation 19 classes colors</b> in 
 <a href="https://github.com/atlan-antillia/TensorFlow-FlexUNet-Tiled-Image-Segmentation-KITTI-Stereo-2015">
 TensorFlow-FlexUNet-Tiled-Image-Segmentation-KITTI-Stereo-2015</a>. <br><br>
-<a id = "class_color_mapping_table"><b>class color mapping table</b><br><br>
+<a id = "class_color_mapping_table"><b>class color mapping table</b></a><br><br>
 <table border=1 style='border-collapse:collapse;' cellpadding='5'>
 <tr><th>Indexed Color</th><th>Color</th><th>RGB</th><th>Class</th></tr>
 <tr><td>0</td><td with='80' height='auto'><img src='./color_class_mapping/background.png' widith='40' height='25'></td><td>(0, 0, 0)</td><td>background</td></tr>
